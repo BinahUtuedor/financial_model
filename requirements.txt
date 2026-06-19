@@ -1,0 +1,51 @@
+# ============================================================
+# Automated Financial Modelling Platform
+# Python dependencies
+# ============================================================
+
+# Data manipulation and analysis
+pandas>=2.0.0
+
+# HTTP requests for Alpha Vantage / Finnhub / FRED APIs
+requests>=2.31.0
+
+# Excel file creation and formatting (build_excel.py)
+openpyxl>=3.1.0
+
+# Excel automation with Python ↔ Excel bridge (excel_writer.py, refresh.py)
+# Requires Excel installed on macOS/Windows; use xlwings.conf for Linux
+xlwings>=0.30.0
+
+# Environment variable management (.env file support)
+python-dotenv>=1.0.0
+
+# Numerical computing (Monte Carlo, sensitivity analysis)
+numpy>=1.24.0
+
+# Statistical distributions for Monte Carlo simulation (Phase 4)
+scipy>=1.11.0
+
+# ============================================================
+# Optional / Future phases
+# ============================================================
+
+# PDF export (Phase 3 board packs)
+# reportlab>=4.0.0
+
+# Database layer (Phase 4 — replace CSV with SQLite)
+# sqlalchemy>=2.0.0
+
+# Scheduling (Phase 4 — cross-platform alternative to Task Scheduler)
+# schedule>=1.2.0
+
+# ============================================================
+# Installation
+# ============================================================
+# pip install -r requirements.txt
+#
+# For xlwings on macOS, also run:
+#   xlwings addin install
+#
+# For xlwings on Linux (headless), use:
+#   pip install xlwings[all]
+#   or use openpyxl only (no Excel required)
